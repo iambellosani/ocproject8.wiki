@@ -7,4 +7,5 @@ The Todo List app is a simple app that allow its users to;<br>
 * Clear all completed todo items
 * Filter and display only completed todo items, active todo items or all todo items
 
-Screenshot of Todo List App
+**Screenshot of Todo List App** <br>
+![Todo List App Home Screen](http://noblewomenfoundation.org/bello/images/todohome.jpg)
