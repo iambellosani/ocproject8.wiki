@@ -1,0 +1,34 @@
+## Todo List App
+### Pros
+* Short loading time
+* Low memory usage
+* Short time of performing functionalities
+* Clean and readable code
+* Perfect commented code
+* Simple design
+
+### Cons
+* Limited functionality
+* Only local storage is used to save data
+
+## TodoListMe App (Competitor)
+### Pros
+* Ability to sort tasks (Normal, Alphabetical, Random and Top 3)
+* Ability to print lists
+* Ability to drag and drop tasks
+* User can create multiple lists
+* User can create categories
+* Data can be saved on a remote
+
+### Cons
+* Long loading time
+* High memory usage
+* Long time of performing functionalities
+* Google ads significantly extend loading time
+* Code is not well organized
+
+## Audit Comparison
+
+![Loading Performance Comparison](http://noblewomenfoundation.org/bello/images/LoadingPerformanceCompare.jpg)
+
+![Actions Performance Comparison](http://noblewomenfoundation.org/bello/images/ActionsPerformance.jpg)
